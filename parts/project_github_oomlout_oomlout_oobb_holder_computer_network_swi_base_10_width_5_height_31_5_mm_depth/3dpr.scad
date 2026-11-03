@@ -36,7 +36,7 @@ difference() {
 								}
 							}
 						}
-						translate(v = [0, 15.0, 0]) {
+						translate(v = [0, 7.5, 0]) {
 							hull() {
 								translate(v = [-69.5, 2.0, 0]) {
 									cylinder(h = 31.5, r = 5);
@@ -814,7 +814,7 @@ difference() {
 								}
 							}
 						}
-						translate(v = [-67.5, 15.0, 25]) {
+						translate(v = [-67.5, 7.5, 25]) {
 							rotate(a = [0, 0, 0]) {
 								difference() {
 									union() {
@@ -983,7 +983,7 @@ difference() {
 								}
 							}
 						}
-						translate(v = [67.5, 15.0, 25]) {
+						translate(v = [67.5, 7.5, 25]) {
 							rotate(a = [0, 0, 0]) {
 								difference() {
 									union() {
@@ -1152,16 +1152,16 @@ difference() {
 								}
 							}
 						}
-						translate(v = [-67.5, 0.0, 0]) {
+						translate(v = [-67.5, 22.5, 0]) {
 							cylinder(h = 4.5, r = 3.25);
 						}
-						translate(v = [67.5, 0.0, 0]) {
+						translate(v = [67.5, 22.5, 0]) {
 							cylinder(h = 4.5, r = 3.25);
 						}
-						translate(v = [-67.5, 0.0, 0]) {
+						translate(v = [-67.5, 22.5, 0]) {
 							cylinder(h = 4.5, r = 1.8);
 						}
-						translate(v = [67.5, 0.0, 0]) {
+						translate(v = [67.5, 22.5, 0]) {
 							cylinder(h = 4.5, r = 1.8);
 						}
 						#translate(v = [-63.625, -33.625, 4.5]) {
@@ -1201,7 +1201,7 @@ difference() {
 				}
 			}
 		}
-		translate(v = [0, 15.0, 0]) {
+		translate(v = [0, 7.5, 0]) {
 			hull() {
 				translate(v = [-69.5, 2.0, 0]) {
 					cylinder(h = 31.5, r = 5);
@@ -1979,7 +1979,7 @@ difference() {
 				}
 			}
 		}
-		translate(v = [-67.5, 15.0, 25]) {
+		translate(v = [-67.5, 7.5, 25]) {
 			rotate(a = [0, 0, 0]) {
 				difference() {
 					union() {
@@ -2148,7 +2148,7 @@ difference() {
 				}
 			}
 		}
-		translate(v = [67.5, 15.0, 25]) {
+		translate(v = [67.5, 7.5, 25]) {
 			rotate(a = [0, 0, 0]) {
 				difference() {
 					union() {
@@ -2317,16 +2317,16 @@ difference() {
 				}
 			}
 		}
-		translate(v = [-67.5, 0.0, 0]) {
+		translate(v = [-67.5, 22.5, 0]) {
 			cylinder(h = 4.5, r = 3.25);
 		}
-		translate(v = [67.5, 0.0, 0]) {
+		translate(v = [67.5, 22.5, 0]) {
 			cylinder(h = 4.5, r = 3.25);
 		}
-		translate(v = [-67.5, 0.0, 0]) {
+		translate(v = [-67.5, 22.5, 0]) {
 			cylinder(h = 4.5, r = 1.8);
 		}
-		translate(v = [67.5, 0.0, 0]) {
+		translate(v = [67.5, 22.5, 0]) {
 			cylinder(h = 4.5, r = 1.8);
 		}
 		#translate(v = [-63.625, -33.625, 4.5]) {

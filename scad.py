@@ -165,7 +165,7 @@ def get_base(thing, **kwargs):
 
     depth_base = 4.5
 
-    strap_heights = [2, height-1]
+    strap_heights = [2, height-1.5]
 
 
     #add plate
@@ -209,7 +209,8 @@ def get_base(thing, **kwargs):
     p3["height"]  = 1
     p3["holes"] = ["top", "bottom"]
     #p3["m"] = "#"
-    pos1 = copy.deepcopy(pos)         
+    pos1 = copy.deepcopy(pos)  
+    pos1[1] += 22.5
     p3["pos"] = pos1
     oobb_base.append_full(thing,**p3)
 
