@@ -1,5 +1,9 @@
 # TP-Link LS1008G switch holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [Project](../../readme.md) · [Assembly PDF](assembly/assembly_instructions.pdf) · [Save offline viewer](https://github.com/oomlout/oomlout_oobb_holder_computer_network_switch_tp_link_ls1008g/raw/main/parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/assembly/assembly_instructions.html) · [Inventory](assembly/parts.csv)
 
 This holder uses a 149 × 74 mm base and two interchangeable straps. The four support screws are spaced 135 × 60 mm apart. The switch sits between the straps with both cable ends open.

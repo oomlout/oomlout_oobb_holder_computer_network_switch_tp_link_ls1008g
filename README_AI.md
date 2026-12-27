@@ -1,5 +1,61 @@
 # Rebuilding the LS1008G holder
 
+<!-- workshop:start -->
+## Recreate the featured design
+
+[Design](parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/README.md) · [Part notes](parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/README_AI.md) · [Edit inputs](config/part_details/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/working.yaml) · [Resolved record](parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/working.yaml) · [Populated record](parts_source/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/working.yaml)
+
+Full ID `oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap`
+
+Input | Value
+---|---
+`model` | `TP-Link LS1008G`
+`device_mm` | `[127, 66.5, 23]`
+`port_count` | `8`
+`width` | `10`
+`height` | `5`
+`depth` | `31.5`
+`base_depth` | `4.5`
+`strap_width` | `14`
+`clear_width` | `127.25`
+`clear_height` | `23.25`
+`legacy_clear_height` | `22.75`
+`corner_radius` | `5`
+`join_x` | `67.5`
+`mount_y` | `30`
+
+Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/` under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+
+```python
+from pathlib import Path
+import subprocess
+import shutil
+
+part = Path("parts") / "oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap"
+output = Path("build") / "recreate" / part.name
+output.mkdir(parents=True, exist_ok=True)
+cad = shutil.which("openscad")
+if not cad:
+    raise FileNotFoundError("OpenSCAD")
+files = ['3dpr.scad', 'part_1/3dpr.scad', 'part_2/3dpr.scad', 'part_3/3dpr.scad']
+for name in files:
+    dst = output / Path(name).with_suffix(".stl")
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run([cad, "-o", str(dst), str(part / name)], check=True)
+    assert dst.stat().st_size > 84, dst
+```
+
+To rebuild from the editable definition, run `python action_make_all.py --filter oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap` from the repository root. This updates published files and can also refresh shared indexes.
+
+**Check the result** — Check the 135 × 60 mm support pattern, the underside nut pockets and the plug release space. Verify that both straps reach the base.
+
+[Layout SCAD](parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/3dpr.scad) · [Layout STL](parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/3dpr.stl) · [Printer project](parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/working.3mf) · [Plate assignments](parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/plates.yaml) · [Assembly PDF](parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/assembly/assembly_instructions.pdf) · [First of 3 indexed pieces](parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/part_1/)
+
+## Rebuild the documentation
+
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+<!-- workshop:end -->
+
 Edit the [holder definition](config/part_details/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/working.yaml) and keep the taxonomy, folder name, instructions and dimension checks consistent. The three indexed pieces are the base and two copies of the same strap. The indices give each physical piece a separate label and download.
 
 ## Build
