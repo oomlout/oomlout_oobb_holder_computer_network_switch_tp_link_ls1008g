@@ -1,44 +1,6 @@
 {
   "home": "readme.md",
-  "id": "oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap",
-  "example": "a cabled LS1008G holder",
-  "purpose": "Secure a TP-Link LS1008G on a base using two interchangeable straps. The front stays open for patch leads.",
-  "caption": "Three leads illustrate the route away from the front ports. The straps sit behind the plugs and close over the case with M3 socket caps.",
-  "check": "Measure the case including its feet. The example opening is 127.25 mm wide and 23.25 mm high.",
-  "verify": "Check the 135 × 60 mm support pattern, the underside nut pockets and the plug release space. Verify that both straps reach the base.",
-  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
-  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
-  "photo": "",
-  "photo_path": null,
-  "links": [
-    [
-      "parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/",
-      "Example design"
-    ],
-    [
-      "parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/working.3mf",
-      "Print project"
-    ],
-    [
-      "parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/3dpr.stl",
-      "Print layout"
-    ],
-    [
-      "parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/assembly/assembly_instructions.html",
-      "Offline guide"
-    ],
-    [
-      "parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/assembly/assembly_instructions.pdf",
-      "Assembly PDF"
-    ],
-    [
-      "navigation_oobb/",
-      "Browse sizes"
-    ]
-  ],
   "mode": "design",
-  "image": "showcase/in-use.jpg",
-  "scene": "showcase/workshop.blend",
   "render": [
     "blender",
     "-b",
@@ -51,7 +13,6 @@
     "-P",
     "showcase/studio.py"
   ],
-  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Hardware references](parts/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap/working.yaml) · AI-generated CAD illustration. Check physical fit before use.",
   "extra": [],
   "exclude": []
 }

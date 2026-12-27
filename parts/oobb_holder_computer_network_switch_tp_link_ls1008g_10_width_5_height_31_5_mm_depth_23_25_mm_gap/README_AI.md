@@ -47,7 +47,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the 135 × 60 mm support pattern, the underside nut pockets and the plug release space. Verify that both straps reach the base.
+**Check the result** — Check the 135 × 60 mm support pattern, the underside nut pockets and the plug release space. Verify that both straps reach the base. Measure the case including its feet. The example opening is 127.25 mm wide and 23.25 mm high.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 3 indexed pieces](part_1/)
 <!-- workshop:end -->
