@@ -1,0 +1,26 @@
+{
+  "case_mm": [
+    127,
+    66.5,
+    23
+  ],
+  "opening_mm": [
+    127.25,
+    23.25
+  ],
+  "width_margin_mm": 0.25,
+  "height_margin_mm": 0.25,
+  "support_pitch_mm": [
+    135.0,
+    60
+  ],
+  "strap_rows_mm": [
+    -15,
+    7.5
+  ],
+  "pairs_checked": 62,
+  "maximum_collision_mm3": 0.0,
+  "excluded": "Four mating screw and nut pairs use smooth display meshes.",
+  "model": "Solid rectangular case envelope. Cables and any projecting feet require a physical check.",
+  "tested_physically": false
+}

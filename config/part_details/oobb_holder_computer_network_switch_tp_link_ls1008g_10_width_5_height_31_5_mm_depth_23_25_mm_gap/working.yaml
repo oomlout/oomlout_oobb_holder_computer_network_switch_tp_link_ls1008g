@@ -1,0 +1,124 @@
+taxonomy:
+- oobb
+- holder
+- computer_network_switch
+- tp_link_ls1008g
+- 10_width
+- 5_height
+- 31_5_mm_depth
+- 23_25_mm_gap
+title: TP-Link LS1008G switch holder
+model: TP-Link LS1008G
+device_mm:
+- 127
+- 66.5
+- 23
+port_count: 8
+width: 10
+height: 5
+depth: 31.5
+base_depth: 4.5
+strap_width: 14
+clear_width: 127.25
+clear_height: 23.25
+legacy_clear_height: 22.75
+corner_radius: 5
+join_x: 67.5
+mount_y: 30
+screw_length: 25
+nut_depth: 2.5
+nut_radius: 3.462
+bore_radius: 1.8
+head_radius: 3
+bridge_layer: 0.3
+hardware:
+  screw:
+    name: M3 x 25 mm socket cap
+    quantity: 4
+    id: hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length
+    identity_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length
+    file: source_file/hardware/screw.glb
+    sha256: fee76d23dc86991d8600e5802fb167788724f2b92cf784a8eeab99246ec5ecdf
+  nut:
+    name: M3 hex nut
+    quantity: 4
+    id: hardware_nut_m3
+    identity_source: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
+    file: source_file/hardware/nut.glb
+    sha256: 7a40e6c0fa302c1c32f53b57d4e5a3c189cd1f3d0ac011b61827077558fcfdf9
+  switch:
+    name: TP-Link LS1008G
+    quantity: 1
+    id: tp_link_ls1008g
+    identity_source: https://www.tp-link.com/uk/business-networking/litewave-switch/ls1008g/v1/
+    reference_code: LS1008G
+    reference_prefix: TP-Link/
+printed_pieces:
+- index: 1
+  role: base
+  quantity: 1
+  plate: 1
+  slot: 1
+  name: Base plate
+  source: part_1/3dpr
+  step: 1
+  y: 0
+  note: Print flat with all four hex pockets against the bed and the countersinks open on top.
+- index: 2
+  role: front
+  quantity: 1
+  plate: 1
+  slot: 1
+  name: Front strap
+  source: part_2/3dpr
+  step: 3
+  y: -15
+  note: Put the broad outer face on the bed with both feet pointing up. Fit at Y = -15 mm.
+- index: 3
+  role: rear
+  quantity: 1
+  plate: 1
+  slot: 1
+  name: Rear strap
+  source: part_3/3dpr
+  step: 3
+  y: 7.5
+  note: Print feet up. This strap matches the front strap. Fit at Y = +7.5 mm.
+steps:
+- title: Seat the four nuts
+  add:
+  - base
+  - nut
+  action: Turn the plate over and press four M3 nuts into the hex pockets. Keep them seated while turning the plate
+    upright.
+- title: Centre the switch
+  add:
+  - switch
+  action: Set the switch on the flat top with cables unplugged. Point the ports towards the long edge opposite the
+    two large holes.
+- title: Place both straps
+  add:
+  - front
+  - rear
+  action: Lower the two straps over the case. Line their feet up with the nut pockets. All four feet must rest on
+    the base without force.
+- title: Fit the four screws
+  add:
+  - screw
+  action: Start all four socket screws from above. Tighten evenly by hand. Check the case can neither slide out
+    nor rock before connecting cables.
+note: Print the base pockets down and both identical straps feet up. Check the 23.25 mm opening against your switch,
+  including its feet.
+archive: scad_output/base_10_width_5_height_31_5_mm_depth/3dpr.stl
+details:
+- Check the complete case including its feet. The nominal envelope is 127 x 66.5 x 23 mm.
+- The opening is 127.25 mm wide and 23.25 mm high. Both cable ends remain open.
+- The straps have no end stops. If the switch slides, use a thin removable grip pad and check the feet still sit
+  flat.
+- Use the four corner countersinks for the support. Select fixings to suit the support and keep the heads flush.
+auxiliary_rows:
+- 22.5
+history: The old README named the Netgear GS105. The 31.5 mm design uses the wider TP-Link footprint. This revision
+  increases its 22.75 mm strap gap by 0.5 mm to clear the 23 mm case, while keeping the same external dimensions
+  and hole pattern. The earlier 37.5 mm draft has a different 94.25 × 101.25 mm cutout. Both historical versions
+  remain in [scad_output](scad_output/). Use the new files above for the LS1008G.

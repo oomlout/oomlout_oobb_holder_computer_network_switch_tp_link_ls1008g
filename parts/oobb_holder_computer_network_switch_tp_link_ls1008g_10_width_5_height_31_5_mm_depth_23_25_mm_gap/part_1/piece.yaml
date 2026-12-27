@@ -1,0 +1,20 @@
+parent: oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap
+index: 1
+role: base
+name: Base plate
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/40ob5z_1
+  bip: https://oom.lt/bip/group_weasel_exit_tomato_1
+  md5: https://oom.lt/md5/66ff11_1
+  oomp: https://oom.lt/oomp/oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap_1
+quantity: 1
+plate: 1
+filament: 1
+assembly: true
+usage: Print flat with all four hex pockets against the bed and the countersinks open
+  on top.
+png_sha256: 6cbc24429abbd130d22235a86f907847575ad9b222fae321981cf2b22196a888
+stl_sha256: 3018e4f7c570f5db5f8ffb05fb89cb030563cb04ce3f2f247e5f962cc6ea57d2
+scad_sha256: 3bf56744593f4a2e1cdfa6ab69b401f56402b15103f28f6aeac4aa7ebc8008af
