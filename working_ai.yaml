@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_holder_computer_network_switch_tp_link_ls1008g/
   title: TP-Link LS1008G switch holder
   featured: oobb_holder_computer_network_switch_tp_link_ls1008g_10_width_5_height_31_5_mm_depth_23_25_mm_gap
   purpose: Secure a TP-Link LS1008G on a base using two interchangeable straps. The front stays open for patch leads.
